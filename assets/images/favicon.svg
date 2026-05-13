@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <polygon id="adt-blade" points="45,50 50,45 55,50 67,33 67,14 50,25 33,14 33,33"/>
+  </defs>
+  <g fill="#1A8FFF">
+    <use href="#adt-blade"/>
+    <use href="#adt-blade" transform="rotate(90 50 50)"/>
+    <use href="#adt-blade" transform="rotate(180 50 50)"/>
+    <use href="#adt-blade" transform="rotate(270 50 50)"/>
+  </g>
+</svg>

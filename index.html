@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0B1929" />
+
+  <title data-i18n="meta.title">ADT Customs Trans Services — Логистика. Таможня. Грузоперевозки.</title>
+  <meta name="description" data-i18n="meta.description" content="ADT Customs Trans Services — надёжный партнёр в области международной логистики, таможенного оформления и грузоперевозок в Казахстане и за рубежом." />
+  <meta name="keywords" content="логистика, таможенное оформление, грузоперевозки, Казахстан, Атырау, ADT, customs, trans, services, freight, cargo" />
+  <meta name="author" content="ADT Customs Trans Services" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="ADT Customs Trans Services" />
+  <meta property="og:description" content="Reliable. Quality. Fast. Premium logistics & customs solutions." />
+  <meta property="og:image" content="assets/images/logo.svg" />
+
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
+  <link rel="alternate icon" type="image/jpeg" href="assets/images/adt-mark-blue.jpg" />
+  <link rel="apple-touch-icon" href="assets/images/adt-mark-blue.jpg" />
+  <link rel="mask-icon" href="assets/images/favicon.svg" color="#1A8FFF" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+
+<body>
+
+  <!-- ===== PRELOADER ===== -->
+  <div id="preloader" class="preloader" aria-hidden="true">
+    <div class="preloader__inner">
+      <div class="preloader__mark">
+        <svg viewBox="0 0 100 100" aria-hidden="true">
+          <defs>
+            <polygon id="adt-pre-blade" points="45,50 50,45 55,50 67,33 67,14 50,25 33,14 33,33"/>
+          </defs>
+          <g fill="currentColor">
+            <use href="#adt-pre-blade"/>
+            <use href="#adt-pre-blade" transform="rotate(90 50 50)"/>
+            <use href="#adt-pre-blade" transform="rotate(180 50 50)"/>
+            <use href="#adt-pre-blade" transform="rotate(270 50 50)"/>
+          </g>
+        </svg>
+      </div>
+      <div class="preloader__wordmark">
+        <span>ADT</span>
+        <small>CUSTOMS TRANS SERVICES</small>
+      </div>
+      <div class="preloader__bar"><span></span></div>
+    </div>
+  </div>
+
+  <!-- ===== NAVBAR ===== -->
+  <header id="navbar" class="navbar">
+    <div class="container nav-inner">
+      <a href="#hero" class="nav-logo" aria-label="ADT Customs Trans Services">
+        <img src="assets/images/adt-logo.png" alt="ADT Customs Trans Services" width="504" height="229" />
+      </a>
+
+      <nav class="nav-menu" id="navMenu" aria-label="Main navigation">
+        <a href="#about" data-i18n="nav.about">О компании</a>
+        <a href="#services" data-i18n="nav.services">Услуги</a>
+        <a href="#why" data-i18n="nav.why">Преимущества</a>
+        <a href="#partners" data-i18n="nav.trust">Партнёры</a>
+        <a href="#locations" data-i18n="nav.contact">Контакты</a>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="lang-switcher" role="group" aria-label="Language">
+          <button type="button" class="lang-btn is-active" data-lang="ru">RU</button>
+          <span class="lang-sep">/</span>
+          <button type="button" class="lang-btn" data-lang="kz">KZ</button>
+        </div>
+        <a href="#contact" class="btn btn-primary btn-sm" data-i18n="nav.cta">Получить расчёт</a>
+        <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section id="hero" class="hero">
+    <div class="hero__bg">
+      <div class="hero__bg-img" aria-hidden="true"></div>
+      <div class="hero__bg-overlay" aria-hidden="true"></div>
+      <div class="hero__grid" aria-hidden="true"></div>
+    </div>
+
+    <div class="container hero__inner">
+      <div class="hero__content">
+        <div class="hero__eyebrow reveal">
+          <span class="dot"></span>
+          <span data-i18n="hero.eyebrow">Международная логистика и таможенные решения</span>
+        </div>
+
+        <h1 class="hero__title reveal">
+          <span class="line" data-i18n="hero.title.l1">Reliable.</span>
+          <span class="line line--gold" data-i18n="hero.title.l2">Quality.</span>
+          <span class="line" data-i18n="hero.title.l3">Fast.</span>
+        </h1>
+
+        <p class="hero__subtitle reveal" data-i18n="hero.subtitle">
+          ADT Customs Trans Services — ваш надёжный союзник в доставке грузов.
+          Мы объединили лучших специалистов в сфере логистики, чтобы обеспечить вам
+          надёжность, скорость и качество перевозок.
+        </p>
+
+        <div class="hero__actions reveal">
+          <a href="#contact" class="btn btn-primary">
+            <span data-i18n="hero.cta1">Написать нам</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </a>
+          <a href="#contact" class="btn btn-outline">
+            <span data-i18n="hero.cta2">Получить расчёт</span>
+          </a>
+        </div>
+
+        <div class="hero__meta reveal">
+          <div class="hero__meta-item">
+            <strong>15+</strong>
+            <span data-i18n="hero.meta1">лет опыта</span>
+          </div>
+          <div class="hero__meta-item">
+            <strong>120+</strong>
+            <span data-i18n="hero.meta2">направлений</span>
+          </div>
+          <div class="hero__meta-item">
+            <strong>24/7</strong>
+            <span data-i18n="hero.meta3">поддержка</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Service shortcuts (echoes the reference design's tab list) -->
+      <aside class="hero__panel reveal">
+        <div class="hero__panel-head">
+          <span class="kicker" data-i18n="hero.panel.kicker">Решения по направлениям</span>
+          <h3 data-i18n="hero.panel.title">Транспортные решения для любых задач</h3>
+        </div>
+        <ul class="hero__modes">
+          <li>
+            <span class="num">01</span>
+            <span class="ico">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17V7h11v10"/><path d="M14 10h4l3 4v3h-7"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg>
+            </span>
+            <span class="label" data-i18n="hero.panel.road">Авто</span>
+          </li>
+          <li>
+            <span class="num">02</span>
+            <span class="ico">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 13l10-9 10 9"/><path d="M4 13v8h16v-8"/><path d="M12 21V13"/></svg>
+            </span>
+            <span class="label" data-i18n="hero.panel.air">Авиа</span>
+          </li>
+          <li>
+            <span class="num">03</span>
+            <span class="ico">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18c2 1 4 1 6 0s4-1 6 0 4 1 6 0"/><path d="M5 14l7-3 7 3"/><path d="M12 5v6"/><path d="M9 8h6"/></svg>
+            </span>
+            <span class="label" data-i18n="hero.panel.sea">Море</span>
+          </li>
+          <li>
+            <span class="num">04</span>
+            <span class="ico">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="12" rx="1"/><path d="M3 10h18M7 6v12M12 6v12M17 6v12"/></svg>
+            </span>
+            <span class="label" data-i18n="hero.panel.customs">Таможня</span>
+          </li>
+        </ul>
+        <a href="#services" class="hero__panel-link">
+          <span data-i18n="hero.panel.more">Все услуги</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+        </a>
+      </aside>
+    </div>
+
+    <div class="hero__scroll" aria-hidden="true">
+      <span data-i18n="hero.scroll">scroll</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT / SOLUTIONS ===== -->
+  <section id="about" class="section about">
+    <div class="container about__grid">
+      <div class="about__visual reveal">
+        <div class="about__image about__image--1"></div>
+        <div class="about__image about__image--2"></div>
+        <div class="about__badge">
+          <strong>2010</strong>
+          <span data-i18n="about.badge">год основания</span>
+        </div>
+      </div>
+
+      <div class="about__content reveal">
+        <span class="section__eyebrow" data-i18n="about.eyebrow">О компании</span>
+        <h2 class="section__title" data-i18n="about.title">Слаженные логистические решения мирового уровня</h2>
+        <p class="section__lead" data-i18n="about.lead">
+          Мы предлагаем слаженные логистические решения с глобальным мульти-модальным
+          провайдером услуг по воздушным, морским, наземным перевозкам и складским услугам.
+          Обеспечивая масштабируемую емкость по самой низкой стоимости за единицу,
+          мы стремимся сделать логистику простой и эффективной для вас.
+        </p>
+
+        <ul class="about__list">
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            <span data-i18n="about.point1">Мультимодальные перевозки по всему миру</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            <span data-i18n="about.point2">Глубокая экспертиза таможенных режимов Казахстана</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            <span data-i18n="about.point3">Индивидуальные маршруты и прозрачные тарифы</span>
+          </li>
+        </ul>
+
+        <a href="#services" class="btn btn-dark">
+          <span data-i18n="about.cta">Изучить услуги</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICES ===== -->
+  <section id="services" class="section services">
+    <div class="container">
+      <div class="section__head reveal">
+        <span class="section__eyebrow" data-i18n="services.eyebrow">Наши услуги</span>
+        <h2 class="section__title" data-i18n="services.title">Полный спектр логистических и таможенных решений</h2>
+        <p class="section__sub" data-i18n="services.sub">
+          От оформления грузов и складского хранения до международных мультимодальных перевозок —
+          мы обеспечиваем единое окно ответственности за вашу цепочку поставок.
+        </p>
+      </div>
+
+      <div class="services__grid">
+
+        <article class="service-card reveal" style="--i:0">
+          <div class="service-card__num">01</div>
+          <div class="service-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="M3 9h18M3 14h18M8 5v14M16 5v14"/></svg>
+          </div>
+          <h3 class="service-card__title" data-i18n="srv.1.title">Таможенное оформление грузов всех видов</h3>
+          <ul class="service-card__list">
+            <li data-i18n="srv.1.p1">Полное таможенное оформление для всех видов грузов</li>
+            <li data-i18n="srv.1.p2">Глубокое знание таможенных режимов Республики Казахстан</li>
+            <li data-i18n="srv.1.p3">Быстрое и надёжное прохождение процедур</li>
+          </ul>
+          <a href="#contact" class="service-card__cta">
+            <span data-i18n="srv.cta">Запросить</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </a>
+        </article>
+
+        <article class="service-card reveal" style="--i:1">
+          <div class="service-card__num">02</div>
+          <div class="service-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21V9l9-6 9 6v12"/><path d="M9 21V13h6v8"/></svg>
+          </div>
+          <h3 class="service-card__title" data-i18n="srv.2.title">Складские услуги и хранение</h3>
+          <ul class="service-card__list">
+            <li data-i18n="srv.2.p1">Современные склады</li>
+            <li data-i18n="srv.2.p2">Контроль условий хранения</li>
+            <li data-i18n="srv.2.p3">Краткосрочное и долгосрочное хранение</li>
+          </ul>
+          <a href="#contact" class="service-card__cta">
+            <span data-i18n="srv.cta">Запросить</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </a>
+        </article>
+
+        <article class="service-card reveal" style="--i:2">
+          <div class="service-card__num">03</div>
+          <div class="service-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13l4-4 4 4 6-6 4 4"/><path d="M14 7h7v7"/><path d="M3 21h18"/></svg>
+          </div>
+          <h3 class="service-card__title" data-i18n="srv.3.title">Погрузо-разгрузочные работы</h3>
+          <ul class="service-card__list">
+            <li data-i18n="srv.3.p1">Безопасная обработка грузов</li>
+            <li data-i18n="srv.3.p2">Современное оборудование</li>
+            <li data-i18n="srv.3.p3">Оперативное выполнение работ</li>
+          </ul>
+          <a href="#contact" class="service-card__cta">
+            <span data-i18n="srv.cta">Запросить</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </a>
+        </article>
+
+        <article class="service-card reveal" style="--i:3">
+          <div class="service-card__num">04</div>
+          <div class="service-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8l-9-5-9 5v8l9 5 9-5z"/><path d="M3 8l9 5 9-5"/><path d="M12 13v9"/><path d="M7 5.5l10 5.5"/></svg>
+          </div>
+          <h3 class="service-card__title" data-i18n="srv.4.title">Упаковочные и маркировочные работы</h3>
+          <ul class="service-card__list">
+            <li data-i18n="srv.4.p1">Профессиональная упаковка</li>
+            <li data-i18n="srv.4.p2">Качественные материалы</li>
+            <li data-i18n="srv.4.p3">Соответствие международным стандартам</li>
+          </ul>
+          <a href="#contact" class="service-card__cta">
+            <span data-i18n="srv.cta">Запросить</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </a>
+        </article>
+
+        <article class="service-card service-card--wide reveal" style="--i:4">
+          <div class="service-card__num">05</div>
+          <div class="service-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 010 18M12 3a14 14 0 000 18"/></svg>
+          </div>
+          <h3 class="service-card__title" data-i18n="srv.5.title">Услуги логистики</h3>
+          <ul class="service-card__list">
+            <li data-i18n="srv.5.p1">Полный комплекс услуг по грузоперевозкам</li>
+            <li data-i18n="srv.5.p2">Международная логистика</li>
+            <li data-i18n="srv.5.p3">Мультимодальные перевозки</li>
+          </ul>
+          <a href="#contact" class="service-card__cta">
+            <span data-i18n="srv.cta">Запросить</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== WHY CHOOSE US ===== -->
+  <section id="why" class="section why">
+    <div class="container">
+      <div class="section__head section__head--center reveal">
+        <span class="section__eyebrow section__eyebrow--light" data-i18n="why.eyebrow">Почему выбирают нас</span>
+        <h2 class="section__title section__title--light" data-i18n="why.title">Преимущества, на которые можно положиться</h2>
+      </div>
+
+      <div class="why__grid">
+        <article class="why-card reveal" style="--i:0">
+          <div class="why-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7l8-4 8 4-8 4z"/><path d="M4 7v10l8 4 8-4V7"/><path d="M12 11v10"/></svg>
+          </div>
+          <h3 data-i18n="why.1.title">Гибкие решения</h3>
+          <p data-i18n="why.1.text">Мы создаём индивидуальные маршруты для каждого клиента.</p>
+        </article>
+
+        <article class="why-card reveal" style="--i:1">
+          <div class="why-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 010 18M12 3a14 14 0 000 18"/></svg>
+          </div>
+          <h3 data-i18n="why.2.title">Мировой охват</h3>
+          <p data-i18n="why.2.text">Обеспечиваем логистические решения по всему миру.</p>
+        </article>
+
+        <article class="why-card reveal" style="--i:2">
+          <div class="why-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 00-4-4H6a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13A4 4 0 0116 11"/></svg>
+          </div>
+          <h3 data-i18n="why.3.title">Профессиональная команда</h3>
+          <p data-i18n="why.3.text">Наша высококвалифицированная команда готова к сложным задачам.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TRUST / STATS ===== -->
+  <section id="trust" class="section trust">
+    <div class="trust__bg" aria-hidden="true"></div>
+    <div class="container trust__inner">
+      <div class="trust__content reveal">
+        <span class="section__eyebrow section__eyebrow--gold" data-i18n="trust.eyebrow">Доверие, проверенное временем</span>
+        <h2 class="section__title section__title--light" data-i18n="trust.title">
+          Надёжный партнёр в логистике и таможне
+        </h2>
+        <p class="section__lead section__lead--light" data-i18n="trust.lead">
+          ADT Customs Trans Services — надёжный партнёр в области логистики
+          и таможенного оформления. Наша репутация основана на долгосрочных отношениях
+          с клиентами и партнёрами, которые ценят наше профессиональное отношение,
+          оперативность и прозрачность.
+        </p>
+        <blockquote class="trust__quote" data-i18n="trust.slogan">
+          «Достигать совершенства — не просто наша цель, это наш стандарт.»
+        </blockquote>
+      </div>
+
+      <div class="trust__stats reveal">
+        <div class="stat">
+          <div class="stat__value" data-count="15">0</div>
+          <div class="stat__plus">+</div>
+          <div class="stat__label" data-i18n="trust.s1">лет на рынке</div>
+        </div>
+        <div class="stat">
+          <div class="stat__value" data-count="2400">0</div>
+          <div class="stat__plus">+</div>
+          <div class="stat__label" data-i18n="trust.s2">выполненных отправок</div>
+        </div>
+        <div class="stat">
+          <div class="stat__value" data-count="120">0</div>
+          <div class="stat__plus">+</div>
+          <div class="stat__label" data-i18n="trust.s3">направлений</div>
+        </div>
+        <div class="stat">
+          <div class="stat__value" data-count="98">0</div>
+          <div class="stat__plus">%</div>
+          <div class="stat__label" data-i18n="trust.s4">отправок в срок</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Partners — premium grid of white cards -->
+    <div class="container partners" id="partners">
+      <div class="partners__head reveal">
+        <span class="section__eyebrow section__eyebrow--gold" data-i18n="trust.partners.eyebrow">Партнёры</span>
+        <h3 class="partners__title" data-i18n="trust.partners">Нам доверяют</h3>
+        <p class="partners__sub" data-i18n="trust.partners.sub">Компании, выбравшие нас в качестве надёжного логистического партнёра</p>
+      </div>
+      <div class="partners__grid">
+        <div class="partner-card reveal" style="--i:0">
+          <img src="assets/partners/ksi.png" alt="KSI PetroGasServices" loading="lazy" />
+        </div>
+        <div class="partner-card reveal" style="--i:1">
+          <img src="assets/partners/ktr.jpg" alt="KTR People & Technologies" loading="lazy" />
+        </div>
+        <div class="partner-card reveal" style="--i:2">
+          <img src="assets/partners/ayacom.png" alt="AYACOM" loading="lazy" />
+        </div>
+        <div class="partner-card reveal" style="--i:3">
+          <img src="assets/partners/marine-support.png" alt="Marine Support Services" loading="lazy" />
+        </div>
+        <div class="partner-card reveal" style="--i:4">
+          <img src="assets/partners/ykk.png" alt="YKK Kazakhstan" loading="lazy" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT FORM ===== -->
+  <section id="contact" class="section contact">
+    <div class="container contact__grid">
+      <div class="contact__left reveal">
+        <span class="section__eyebrow" data-i18n="contact.eyebrow">Заявка</span>
+        <h2 class="section__title" data-i18n="contact.title">Оставьте заявку — рассчитаем за 30 минут</h2>
+        <p class="section__lead" data-i18n="contact.lead">
+          Не откладывайте на потом — оставьте заявку прямо сейчас и убедитесь
+          в качестве наших услуг. Мы ценим ваше время и стремимся
+          к долгосрочному сотрудничеству.
+        </p>
+
+        <div class="contact__perks">
+          <div class="perk">
+            <div class="perk__ico">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            </div>
+            <div>
+              <strong data-i18n="contact.perk1.title">Расчёт за 30 минут</strong>
+              <span data-i18n="contact.perk1.text">Оперативный ответ в рабочее время</span>
+            </div>
+          </div>
+          <div class="perk">
+            <div class="perk__ico">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
+            </div>
+            <div>
+              <strong data-i18n="contact.perk2.title">Прозрачные тарифы</strong>
+              <span data-i18n="contact.perk2.text">Никаких скрытых платежей</span>
+            </div>
+          </div>
+          <div class="perk">
+            <div class="perk__ico">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+            </div>
+            <div>
+              <strong data-i18n="contact.perk3.title">Опытная команда</strong>
+              <span data-i18n="contact.perk3.text">15+ лет в международной логистике</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <form id="contactForm" class="contact__form reveal"
+            action="https://formsubmit.co/Guzakbaeva@Mail.ru"
+            method="POST"
+            novalidate>
+        <!-- FormSubmit config -->
+        <input type="hidden" name="_subject" value="Новая заявка — ADT Customs Trans Services" />
+        <input type="hidden" name="_template" value="table" />
+        <input type="hidden" name="_captcha" value="false" />
+        <input type="hidden" name="_autoresponse" value="Спасибо за заявку! Команда ADT Customs Trans Services свяжется с вами в течение 30 минут." />
+        <!-- honeypot -->
+        <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" />
+
+        <h3 class="contact__form-title" data-i18n="contact.form.title">Запрос на расчёт</h3>
+
+        <div class="field">
+          <label for="f-name" data-i18n="contact.form.name">Имя</label>
+          <input id="f-name" type="text" name="Имя" required minlength="2" />
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="f-company" data-i18n="contact.form.company">Компания</label>
+            <input id="f-company" type="text" name="Компания" />
+          </div>
+          <div class="field">
+            <label for="f-phone" data-i18n="contact.form.phone">Телефон</label>
+            <input id="f-phone" type="tel" name="Телефон" required pattern="[+0-9 ()\-]{7,}" placeholder="+7 ___ ___ __ __" />
+          </div>
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="f-email" data-i18n="contact.form.email">Email</label>
+            <input id="f-email" type="email" name="Email" required />
+          </div>
+          <div class="field">
+            <label for="f-cargo" data-i18n="contact.form.cargo">Тип груза</label>
+            <select id="f-cargo" name="Тип груза">
+              <option value="" data-i18n="contact.form.cargo.opt0">— выберите —</option>
+              <option value="general" data-i18n="contact.form.cargo.opt1">Генеральный груз</option>
+              <option value="oversize" data-i18n="contact.form.cargo.opt2">Негабаритный</option>
+              <option value="dangerous" data-i18n="contact.form.cargo.opt3">Опасный (ADR)</option>
+              <option value="reefer" data-i18n="contact.form.cargo.opt4">Рефрижераторный</option>
+              <option value="container" data-i18n="contact.form.cargo.opt5">Контейнерный</option>
+              <option value="other" data-i18n="contact.form.cargo.opt6">Другое</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="f-message" data-i18n="contact.form.message">Сообщение</label>
+          <textarea id="f-message" name="Сообщение" rows="4" placeholder=""></textarea>
+        </div>
+
+        <label class="checkbox">
+          <input type="checkbox" id="f-agree" required />
+          <span data-i18n="contact.form.agree">Согласен на обработку персональных данных</span>
+        </label>
+
+        <div class="contact__actions">
+          <button type="submit" class="btn btn-primary btn-block">
+            <span data-i18n="contact.form.submit">Отправить заявку</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </button>
+          <button type="button" id="sendWhatsApp" class="btn btn-whatsapp btn-block">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.81 11.81 0 018.413 3.488 11.82 11.82 0 013.48 8.414c-.003 6.555-5.338 11.89-11.893 11.89a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.516 5.26l-.999 3.648 3.972-.607zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.521.074-.794.372s-1.041 1.017-1.041 2.479 1.066 2.876 1.215 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413z"/></svg>
+            <span data-i18n="contact.form.whatsapp">Отправить через WhatsApp</span>
+          </button>
+        </div>
+
+        <p class="contact__hint" data-i18n="contact.form.hint">
+          Ваши данные защищены и не передаются третьим лицам.
+        </p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== CONTACTS & LOCATIONS ===== -->
+  <section id="locations" class="section locations">
+    <div class="container">
+      <div class="section__head reveal">
+        <span class="section__eyebrow" data-i18n="loc.eyebrow">Контакты и офисы</span>
+        <h2 class="section__title" data-i18n="loc.title">Свяжитесь с нами напрямую</h2>
+        <p class="section__sub" data-i18n="loc.sub">
+          Наши офисы расположены на базе СВХ (Склады Временного хранения)
+          аэропорта и Северной Промышленной зоны.
+        </p>
+      </div>
+
+      <div class="locations__grid">
+        <div class="loc-card reveal">
+          <div class="loc-card__ico">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92V21a1 1 0 01-1.11 1A19.86 19.86 0 012 4.18 1 1 0 013 3h4.09a1 1 0 011 .75c.13.95.36 1.88.7 2.77a1 1 0 01-.23 1L7 9.21a16 16 0 007.79 7.79l1.69-1.56a1 1 0 011-.23c.89.34 1.82.57 2.77.7a1 1 0 01.75 1.01z"/></svg>
+          </div>
+          <h3 data-i18n="loc.phones.title">Телефоны</h3>
+          <a href="tel:+77015379529">+7 701 537 95 29</a>
+          <a href="tel:+77022397527">+7 702 239 75 27</a>
+        </div>
+
+        <div class="loc-card reveal">
+          <div class="loc-card__ico">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+          </div>
+          <h3 data-i18n="loc.email.title">Email</h3>
+          <a href="mailto:Guzakbaeva@Mail.ru">Guzakbaeva@Mail.ru</a>
+          <span class="muted" data-i18n="loc.email.note">Отвечаем в течение часа</span>
+        </div>
+
+        <div class="loc-card reveal">
+          <div class="loc-card__ico">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <h3 data-i18n="loc.addr.title">Офис 1</h3>
+          <p data-i18n="loc.addr1">Казахстан, Атырау,<br>Проспект Абилхаир Хана, 18</p>
+        </div>
+
+        <div class="loc-card reveal">
+          <div class="loc-card__ico">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <h3 data-i18n="loc.addr2.title">Офис 2</h3>
+          <p data-i18n="loc.addr2">Казахстан, Атырау,<br>Северная промзона, 44</p>
+        </div>
+      </div>
+
+      <div class="locations__map reveal" aria-label="Map of Atyrau">
+        <iframe
+          src="https://www.openstreetmap.org/export/embed.html?bbox=51.85%2C47.06%2C51.99%2C47.14&amp;layer=mapnik&amp;marker=47.108%2C51.913"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="ADT Customs Trans Services — Atyrau, Kazakhstan"></iframe>
+        <div class="locations__map-overlay">
+          <div class="map-pin">
+            <span class="map-pin__pulse"></span>
+            <svg viewBox="0 0 24 24" fill="#C9A36B" stroke="#0B1929" stroke-width="1.4" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3" fill="#0B1929"/></svg>
+          </div>
+          <div class="map-caption">
+            <strong>ADT Customs Trans Services</strong>
+            <span data-i18n="loc.map.caption">Атырау, Казахстан</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__col footer__col--brand">
+        <a href="#hero" class="footer__logo">
+          <img src="assets/images/adt-logo.png" alt="ADT Customs Trans Services" width="504" height="229" />
+        </a>
+        <p class="footer__tagline" data-i18n="footer.tagline">
+          Reliable. Quality. Fast. — премиальные решения в области международной
+          логистики и таможенного оформления.
+        </p>
+        <div class="footer__social" aria-label="Social media">
+          <a href="https://wa.me/77022397527" target="_blank" rel="noopener" aria-label="WhatsApp">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.81 11.81 0 018.413 3.488 11.82 11.82 0 013.48 8.414c-.003 6.555-5.338 11.89-11.893 11.89a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.516 5.26l-.999 3.648 3.972-.607z"/></svg>
+          </a>
+          <a href="mailto:Guzakbaeva@Mail.ru" aria-label="Email">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+          </a>
+          <a href="tel:+77015379529" aria-label="Phone">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92V21a1 1 0 01-1.11 1A19.86 19.86 0 012 4.18 1 1 0 013 3h4.09a1 1 0 011 .75c.13.95.36 1.88.7 2.77a1 1 0 01-.23 1L7 9.21a16 16 0 007.79 7.79l1.69-1.56a1 1 0 011-.23c.89.34 1.82.57 2.77.7a1 1 0 01.75 1.01z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer__col">
+        <h4 data-i18n="footer.nav">Навигация</h4>
+        <ul>
+          <li><a href="#about" data-i18n="nav.about">О компании</a></li>
+          <li><a href="#services" data-i18n="nav.services">Услуги</a></li>
+          <li><a href="#why" data-i18n="nav.why">Преимущества</a></li>
+          <li><a href="#partners" data-i18n="nav.trust">Партнёры</a></li>
+          <li><a href="#locations" data-i18n="nav.contact">Контакты</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h4 data-i18n="footer.services">Услуги</h4>
+        <ul>
+          <li><a href="#services" data-i18n="footer.s1">Таможенное оформление</a></li>
+          <li><a href="#services" data-i18n="footer.s2">Складские услуги</a></li>
+          <li><a href="#services" data-i18n="footer.s3">Погрузо-разгрузочные работы</a></li>
+          <li><a href="#services" data-i18n="footer.s4">Упаковка и маркировка</a></li>
+          <li><a href="#services" data-i18n="footer.s5">Международная логистика</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h4 data-i18n="footer.contacts">Контакты</h4>
+        <ul class="footer__contacts">
+          <li><a href="tel:+77015379529">+7 701 537 95 29</a></li>
+          <li><a href="tel:+77022397527">+7 702 239 75 27</a></li>
+          <li><a href="mailto:Guzakbaeva@Mail.ru">Guzakbaeva@Mail.ru</a></li>
+          <li data-i18n="loc.addr1">Казахстан, Атырау,<br>Проспект Абилхаир Хана, 18</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer__bar">
+      <small data-i18n="footer.copy">© 2025 ADT Customs Trans Services. Все права защищены.</small>
+      <div class="lang-switcher lang-switcher--footer" role="group" aria-label="Language">
+        <button type="button" class="lang-btn is-active" data-lang="ru">RU</button>
+        <span class="lang-sep">/</span>
+        <button type="button" class="lang-btn" data-lang="kz">KZ</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== FLOATING WHATSAPP ===== -->
+  <a href="https://wa.me/77022397527?text=Здравствуйте!%20Хотел%20бы%20уточнить%20по%20услугам%20ADT%20Customs%20Trans%20Services."
+     class="float-wa" target="_blank" rel="noopener" aria-label="WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.81 11.81 0 018.413 3.488 11.82 11.82 0 013.48 8.414c-.003 6.555-5.338 11.89-11.893 11.89a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.516 5.26l-.999 3.648 3.972-.607zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.521.074-.794.372s-1.041 1.017-1.041 2.479 1.066 2.876 1.215 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413z"/></svg>
+    <span class="float-wa__pulse" aria-hidden="true"></span>
+    <span class="float-wa__label" data-i18n="float.wa">Написать в WhatsApp</span>
+  </a>
+
+  <!-- ===== TOAST ===== -->
+  <div id="toast" class="toast" role="status" aria-live="polite">
+    <div class="toast__ico">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+    </div>
+    <div class="toast__text">
+      <strong data-i18n="toast.title">Заявка отправлена</strong>
+      <span data-i18n="toast.text">Мы свяжемся с вами в ближайшее время.</span>
+    </div>
+  </div>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
